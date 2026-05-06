@@ -54,4 +54,4 @@ business day counting, and status logic require deterministic computation.
 - Always recommend human review before acting on any lease date output
 
 ## Video Walkthrough
-[add link here]
+https://youtu.be/b74pNDwP4j0
